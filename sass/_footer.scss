@@ -1,0 +1,36 @@
+footer{
+    padding: 60px 100px;
+    background-color: #331C18;
+    margin-top: 100px;
+    .texts{
+        display: flex;
+        justify-content: space-between;
+        p{
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            color: white;
+            margin-top: 20px;
+        }
+        h3{
+color: #FFFFFF;
+            font-weight: 500;
+font-size: 24px;
+line-height: 30px;
+letter-spacing: 0%;
+vertical-align: middle;
+
+        }
+    }
+    p{
+color: #F8F8F8;
+        font-weight: 500;
+font-style: Medium;
+font-size: 14px;
+line-height: 20px;
+letter-spacing: 0%;
+text-align: center;
+vertical-align: middle;
+margin-top: 30px;
+    }
+}

@@ -1,0 +1,39 @@
+header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 100px 100px;
+    background-color: #FFF9ED;
+    span{
+color: #FF730D;
+        font-weight: 500;
+font-size: 18px;
+line-height: 100%;
+letter-spacing: 0%;
+
+    }
+    h1{
+        font-family: "Titania MF";
+font-weight: 400;
+font-size: 60px;
+line-height: 66px;
+letter-spacing: 6%;
+margin-top: 10px;
+
+    }
+    p{
+color: #331C18;
+        font-weight: 400;
+font-size: 18px;
+line-height: 30px;
+letter-spacing: 0%;
+
+    }
+    img{
+        width: 500px;
+    }
+}
+
+
+
+

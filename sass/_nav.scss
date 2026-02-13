@@ -1,0 +1,38 @@
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 130px;
+    .logo{
+        h3{
+            font-family: "Titania MF";
+font-weight: 400;
+font-size: 36px;
+line-height: 70px;
+letter-spacing: 6%;
+color: #FF730D;
+        }
+        h4{
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-family: "Titania MF";
+font-weight: 400;
+font-size: 17px;
+text-transform: uppercase;
+margin-top: -20px;
+letter-spacing: 70%;
+color: #331C18;
+        }
+        
+    }
+    .links{
+        display: flex;
+        align-items: center;
+        gap: 30px;
+        a{
+            text-decoration: none;
+            color: #331C18;
+        }
+    }
+}
